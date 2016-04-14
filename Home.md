@@ -1,4 +1,4 @@
-Magento Payment Bridge for NMI 
+#### Magento Payment Bridge for NMI 
 
  - Magento 1.9.x 
 
